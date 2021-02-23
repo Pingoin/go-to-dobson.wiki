@@ -10,3 +10,5 @@
 
 ## Befehlsliste:
 * 00 -> Status
+* 01 -> Positionsabfrage
+* `02;az(64 bit Float);alt(64 bit Float)\n` -> Positionsvorgabe 
