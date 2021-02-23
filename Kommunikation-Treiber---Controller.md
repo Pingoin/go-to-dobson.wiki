@@ -1,14 +1,14 @@
 ## Telegrammstruktur:
 * Telegramme sind ASCII-Lesbar
-* Roh-Daten werden in HEX-Format (kleine Buchstaben) übertragen
+* Zahlenwerte werden als lesbaren String mit 18 Zeichen übertragen (inclusive vorzeichen und Dezimaltrenner).
 * Parameter werden durch ";" getrennt
 * Telegramme enden mit "\n"
 * die ersten zwei Zeichen enthalten den Befehlscode als HEX gefolgt von ";"
-* Antworten werden unter dem Selben Befehl gesendet
-* Controller schickt nicht ungefragt
+* Antworten werden unter dem selben Befehl gesendet
+* der Controller schickt nicht ohne anfrage (Ausnahme: Positionsmeldungen)
 
 
 ## Befehlsliste:
 * 00 -> Status
 * 01 -> Positionsabfrage
-* `02;az(64 bit Float);alt(64 bit Float)\n` -> Positionsvorgabe 
+* `02;azimut;altitude\n` -> Positionsvorgabe 
